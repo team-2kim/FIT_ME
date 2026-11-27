@@ -1,4 +1,4 @@
-package com.fitme.user.model;
+package com.theFit.user.model;
 
 import org.springframework.stereotype.Service;
 

@@ -1,13 +1,13 @@
-package com.fitme;
+package com.theFit;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class FitmeApplication {
+public class theFitApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(FitmeApplication.class, args);
+		SpringApplication.run(theFitApplication.class, args);
 	}
 
 }

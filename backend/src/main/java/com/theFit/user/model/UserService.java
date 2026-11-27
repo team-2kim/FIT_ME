@@ -1,4 +1,4 @@
-package com.fitme.user.model;
+package com.theFit.user.model;
 
 public interface UserService {
 }

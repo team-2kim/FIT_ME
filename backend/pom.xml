@@ -8,8 +8,8 @@
 		<version>4.0.10</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.fitme</groupId>
-	<artifactId>fitme</artifactId>
+	<groupId>com.theFit</groupId>
+	<artifactId>theFit</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>

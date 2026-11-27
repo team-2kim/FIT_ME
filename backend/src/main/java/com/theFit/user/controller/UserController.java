@@ -1,4 +1,4 @@
-package com.fitme.user.controller;
+package com.theFit.user.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 

@@ -1,4 +1,4 @@
-name: fitme-team-db
+name: theFit-team-db
 
 services:
   mysql:

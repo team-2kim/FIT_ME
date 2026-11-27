@@ -1,4 +1,4 @@
-# FITME 로컬 개발 환경 구성
+# THE FIT 로컬 개발 환경 구성
 
 Docker Compose를 사용하여 팀원들의 MySQL 및 Redis 개발 환경을 통일합니다.
 
@@ -80,8 +80,8 @@ cp .env.example .env
 # DB
 DB_HOST=127.0.0.1
 DB_PORT=3307
-DB_NAME=fitme
-DB_USER=fitme
+DB_NAME=theFit
+DB_USER=theFit
 DB_PASSWORD=your_db_password
 MYSQL_ROOT_PASSWORD=your_root_password
 
@@ -143,8 +143,8 @@ docker compose ps
 
 | 컨테이너 | 정상 상태 |
 | --- | --- |
-| `fitme-team-db-mysql-1` | healthy |
-| `fitme-team-db-redis-1` | healthy |
+| `theFit-team-db-mysql-1` | healthy |
+| `theFit-team-db-redis-1` | healthy |
 
 두 컨테이너가 모두 `healthy` 상태가 된 후 백엔드를 실행합니다.
 
@@ -178,8 +178,8 @@ DBeaver 또는 MySQL Workbench에서 다음 정보를 사용하여 접속합니�
 | --- | --- |
 | Host | 127.0.0.1 |
 | Port | 3307 |
-| Database | fitme |
-| Username | fitme |
+| Database | theFit |
+| Username | theFit |
 | Password | `.env`의 `DB_PASSWORD` |
 
 포트 또는 계정 정보를 변경한 경우 `.env`에 설정된 값을 사용합니다.
@@ -187,7 +187,7 @@ DBeaver 또는 MySQL Workbench에서 다음 정보를 사용하여 접속합니�
 터미널에서 직접 접속할 수도 있습니다.
 
 ```bash
-docker compose exec mysql mysql -u fitme -p fitme
+docker compose exec mysql mysql -u theFit -p theFit
 ```
 
 접속 후 데이터베이스를 확인합니다.
@@ -227,7 +227,7 @@ Redis는 로컬 개발용 임시 데이터 저장소로 사용하며, 현재 영
 백엔드의 `application.properties`는 `infra/.env` 파일을 참조하도록 설정되어 있습니다.
 
 ```properties
-spring.application.name=fitme
+spring.application.name=theFit
 
 # Environment
 spring.config.import=file:../infra/.env[.properties]
@@ -259,7 +259,7 @@ IntelliJ에서 `backend` 디렉토리를 프로젝트로 열고 실행합니다.
 | --- | --- |
 | JDK | Java 21 |
 | Working directory | FIT_ME/backend |
-| Main class | com.fitme.FitmeApplication |
+| Main class | com.theFit.theFitApplication |
 
 환경변수 파일을 상대 경로로 참조하므로 Working directory는 반드시 `backend` 디렉토리로 설정합니다.
 
