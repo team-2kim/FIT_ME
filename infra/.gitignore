@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local Docker Compose overrides
+compose.override.yaml
+compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Database backups
+backups/
+dumps/
+
+# OS files
+.DS_Store
+Thumbs.db
